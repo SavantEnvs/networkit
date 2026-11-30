@@ -1,0 +1,9 @@
+project: savantenvs/networkit
+target: fuzz-mtx
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-mtx/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_mtx
+    libfuzzer: true
+    timeout: 10

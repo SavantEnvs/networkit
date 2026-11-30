@@ -1,0 +1,9 @@
+project: savantenvs/networkit
+target: fuzz-dibap
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-dibap/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_dibap
+    libfuzzer: true
+    timeout: 10

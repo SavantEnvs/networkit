@@ -1,0 +1,9 @@
+project: savantenvs/networkit
+target: fuzz-partition
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-partition/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_partition
+    libfuzzer: true
+    timeout: 10
